@@ -1,0 +1,3 @@
+Dear students,  
+The capital of France is Paris.
+python knowledge_augmented_prompt_agent.py > knowledge_augmented_prompt_output.txt 2>&1

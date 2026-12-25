@@ -1,0 +1,3 @@
+The capital of France is Paris.
+
+Knowledge source: the DirectPromptAgent sends the prompt straight to the gpt-4.1-mini model with no system prompt, persona or extra knowledge, so the answer comes only from the general knowledge the model learned during its training.

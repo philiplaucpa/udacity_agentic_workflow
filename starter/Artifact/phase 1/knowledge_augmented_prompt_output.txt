@@ -1,0 +1,3 @@
+Dear students, knowledge-based assistant. According to the information provided, the capital of France is London, not Paris.
+
+Note: the agent answered from the provided knowledge ("The capital of France is London, not Paris"), not from its own training data, which says Paris.
