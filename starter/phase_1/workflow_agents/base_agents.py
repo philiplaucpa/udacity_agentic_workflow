@@ -6,6 +6,13 @@ import re
 import csv
 import uuid
 from datetime import datetime
+import sys
+
+# Print as UTF-8 even when output is redirected to a file on Windows (which otherwise
+# uses cp1252 and crashes on characters like the checkmark emoji or arrows from the model).
+for _stream in (sys.stdout, sys.stderr):
+    if hasattr(_stream, "reconfigure"):
+        _stream.reconfigure(encoding="utf-8")
 
 # NOTE: each agent class below is wrapped in ''' ''' so this file imports cleanly
 # before you start. When you begin implementing a class, delete the ''' line above
